@@ -19,9 +19,10 @@ API Validation: Integrity validation via PW request context to simulate api call
 
 3. Risk Assessment
 
-Risco	                        Impacto	              Mitigação
-Checkout Fail   	            Critical	          Sanity check on each deploy.
-Inconsistência de Sessão	    High	              Validate before after refresh.
+| Risk | Impact | Mitigation |
+|---|---|---|
+| Checkout Fail  | Critical | Sanity check on each deploy. |
+| Inconsistência de Sessão | High | Validate before after refresh. |
 
 4. Entry and Exit Criteria 
 
